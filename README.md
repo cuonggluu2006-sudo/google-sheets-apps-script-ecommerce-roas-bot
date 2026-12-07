@@ -19,4 +19,9 @@ This open-source **Google Apps Script** starter (`free_daily_roas_alert.gs`) tur
 - [AI Lead Qualification & Auto-Reply Agent Pack ($29)](https://cuongluu6.gumroad.com/l/n8n-ai-lead-qualification-agent-pack)
 - [Complete SME & Agency Mega-Bundle ($39 — Save $48)](https://cuongluu6.gumroad.com/l/complete-sme-automation-bundle)
 
+## Free Vietnamese Guides & Formulas (`0đ`)
+- 📘 **Excel Real Estate Comparison & Break-Even ROAS Formulas (Public Gist):** https://gist.github.com/cuonggluu2006-sudo/2cd65ef080e67b5f71f242a957f3fc79
+- 📚 **Vietnamese Practical Guides Library:** https://monneystudio.online/huong-dan
+- 🎁 **Free Starter Downloads (`0đ`, no signup):** https://monneystudio.online/dung-thu
+
 Custom Google Workspace & n8n automation from **$99+**: `cuonggluu.2006@gmail.com`.
